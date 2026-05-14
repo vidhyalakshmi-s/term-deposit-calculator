@@ -29,7 +29,9 @@ npm start
 ```
 
 You will be prompted to enter:
-Deposit Amount, Interest rate, term and frequency of interest payment
+Deposit Amount, Interest rate, term in months and frequency of interest payment.
+
+Final balance at end of term and interest paid will be returned as output.
 
 ## Running Tests
 
