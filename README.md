@@ -65,3 +65,25 @@ Auto-fix formatting:
 npm run format
 ```
 
+## Example
+
+### Input
+╔══════════════════════════════════════╗
+║      Term Deposit Calculator         ║
+╚══════════════════════════════════════╝
+Start deposit amount (e.g. 10000): $10000
+Annual interest rate (e.g. 1.10): %1.10
+Investment term in months (e.g. 36 = 3 years): 36
+Interest paid options: monthly, quarterly, annually, term
+Choose interest paid: term
+
+### Output
+────────────────────────────────────────
+Results
+────────────────────────────────────────
+Start deposit:    $10,000
+Investment term:  3 years
+Interest paid:    At Maturity
+Interest earned:  $330
+Final balance:    $10,330
+────────────────────────────────────────

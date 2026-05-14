@@ -38,9 +38,14 @@
     "ts-node": "^10.9.2",
     "typescript": "^5.9.3"
   },
-"jest": {
-  "preset": "ts-jest",
-  "testEnvironment": "node",
-  "testMatch": ["**/tests/**/*.test.ts"]
-}
+  "jest": {
+    "preset": "ts-jest",
+    "testEnvironment": "node",
+    "testMatch": [
+      "**/tests/**/*.test.ts"
+    ]
+  },
+  "dependencies": {
+    "readline": "^1.3.0"
+  }
 }
