@@ -1,8 +1,9 @@
 import { CalculatorInput, CalculatorResult, Frequency } from '../src/types';
 import { COMPOUNDS_PER_YEAR } from './constants';
+import { validateInput } from './validator';
 
 export function calculateTermDeposit(input: CalculatorInput): CalculatorResult {
-
+  validateInput(input);
   const { principal, rate, termInMonths, frequency } = input;
 
   const r = rate / 100;
