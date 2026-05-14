@@ -1,4 +1,4 @@
-import { CalculatorInput, Frequency } from '../src/types';
+import { Frequency } from '../src/types';
 import { calculateTermDeposit } from '../src/calculator';
 
 describe('Given Happy path example scenario', () => {
